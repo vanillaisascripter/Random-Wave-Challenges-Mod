@@ -12,6 +12,17 @@
   "version": "v1.0.0",
   "developer": "Ppurequasar",
   "description": "Find random wave challenges and earn points for beating them. ",
+  "dependencies": {
+  "hiimjasmine00.user_data_api": ">=v3.0.0"
+},
+"settings": {
+  "share-points": {
+    "type": "bool",
+    "name": "Share my points",
+    "description": "Lets other players with this mod see your points.",
+    "default": true
+  }
+},
   "resources": {
     "sprites": [
       "resources/*.png"

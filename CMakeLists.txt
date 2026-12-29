@@ -5,7 +5,12 @@ set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64")
 
 project(WaveChallenge VERSION 1.0.0)
 
-add_library(${PROJECT_NAME} SHARED src/main.cpp)
+add_library(${PROJECT_NAME} SHARED
+    src/WavePopup.cpp
+    src/SearchButton.cpp
+    src/Points.cpp
+    src/Profile.cpp
+)
 
 if (NOT DEFINED ENV{GEODE_SDK})
     message(FATAL_ERROR "GEODE_SDK is not set. Run: geode sdk install")
