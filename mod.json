@@ -1,0 +1,20 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "tags": [
+    "gameplay"
+  ],
+  "id": "ppurequasar.wave-challenge",
+  "name": "Random Wave Challenge Tab",
+  "version": "v1.0.0",
+  "developer": "Ppurequasar",
+  "description": "Find random wave challenges and earn points for beating them. ",
+  "resources": {
+    "sprites": [
+      "resources/*.png"
+    ]
+  }
+}
